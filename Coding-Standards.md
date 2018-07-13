@@ -5,7 +5,8 @@
 * kein Punkt in der letzten Zeile
 * kein Punkt nach der letzten Anweisung innerhalb von [ ]
 * Leerzeile nach Methodennamen bzw. Deklaration der Methodenvariablen 
-* Leerzeichen um @ 
+* Leerzeichen um @
+* Klammern um Points, zB: (69 @ 42)
 * Leerzeichen um Rechenzeichen 
 * Leerzeichen nach ^ 
 * Leerzeichen um := , = , < , > , <= , >= und -> - ] am Ende einer Schleife/Verzweigung (nicht) in separate Zeile 
