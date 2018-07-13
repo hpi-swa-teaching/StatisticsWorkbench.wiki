@@ -1,0 +1,26 @@
+### Zu Beginn unseres Projektes einigten wir uns auf folgende Coding Standards:
+
+* keine Leerzeichen nach: ( [ { 
+* keine Leerzeichen vor: ) ] } 
+* kein Punkt in der letzten Zeile
+* kein Punkt nach der letzten Anweisung innerhalb von [ ]
+* Leerzeile nach Methodennamen bzw. Deklaration der Methodenvariablen 
+* Leerzeichen um @ 
+* Leerzeichen um Rechenzeichen 
+* Leerzeichen nach ^ 
+* Leerzeichen um := , = , < , > , <= , >= und -> - ] am Ende einer Schleife/Verzweigung (nicht) in separate Zeile 
+
+* bei Kaskadenaufrufen:
+```smalltalk
+PieChart new
+  radius: self defaultRadius;
+  chartCenter: self defaultWorldPosition;
+  extent: self defaultExtent.
+```
+
+* bei Verzweigungen:
+```smalltalk
+(aName isEmpty) 
+  ifTrue: [datasetName := 'Dataset', self datasetCount]
+  ifFalse: [datasetName := aName].
+```
