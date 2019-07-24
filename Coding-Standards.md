@@ -4,6 +4,7 @@
 * keine Leerzeichen vor: ) ] } 
 * Leerzeichen nach : (davor keines)
 * kein Punkt in der letzten Zeile
+* Bedingung geklammert, ifTrue und ifFalse in neue Zeile
 * Leerzeichen bei Variablendeklaration | var | 
 * Leerzeile nach Variablendeklaration
 * kein Punkt nach der letzten Anweisung innerhalb von [ ]
