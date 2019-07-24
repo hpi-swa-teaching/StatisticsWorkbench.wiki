@@ -4,6 +4,7 @@
 * keine Leerzeichen vor: ) ] } 
 * Leerzeichen nach : (davor keines)
 * kein Punkt in der letzten Zeile
+* Leerzeichen nach Variablendeklaration | var |
 * kein Punkt nach der letzten Anweisung innerhalb von [ ]
 * Leerzeile nach Methodennamen bzw. Deklaration der Methodenvariablen 
 * Leerzeichen um @
