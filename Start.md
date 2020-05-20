@@ -1,1 +1,0 @@
-Wähle ein Thema auf der rechten Seite aus.
