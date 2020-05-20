@@ -13,7 +13,7 @@ Bitte in der folgenden Tabelle eintragen, wie viele Stunden ihr in dieser Woche 
 
 # Wie lange habt ihr an Issue x gearbeitet?
 
-Bitte in der folgenden Tabelle eintragen, wie lange ihr an einem Issue gearbeitet habt. Wir rechnen in pair Programming Stunden. Markiert die Stundenanzahl in der Form *garbeitete Zeit/geschätzte Zeit*. Falls ihr über mehrere Sprints an einem Issue gearbeitet habt, dann markiert dies mit einem - (Bsp. Woche 1 5 Stunden, Woche 2 4 Stunden wird zu 5-4.
+Bitte in der folgenden Tabelle eintragen, wie lange ihr an einem Issue gearbeitet habt. Wir rechnen in pair Programming Stunden. Markiert die Stundenanzahl in der Form *gearbeitete Zeit/geschätzte Zeit*. Falls ihr über mehrere Sprints an einem Issue gearbeitet habt, dann markiert dies mit einem - (Bsp. Woche 1 5 Stunden, Woche 2 4 Stunden wird zu 5-4).
 
 | reale Zeit/geschätzte Zeit | [#82](https://github.com/hpi-swa-teaching/StatisticsWorkbench/issues/82) | Issue y | Issue z | Issue a | Issue a | Issue b | issue b | issue b | issue b | issue b | issue b | issue b | issue b | issue b |
 |----------------------------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|
