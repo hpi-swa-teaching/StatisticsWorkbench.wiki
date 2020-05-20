@@ -11,6 +11,7 @@ Der Verlauf des Projekts wird hier dokumentiert
 
 # 2. Sprint, Woche 2+3
 ## Woche 2
+- steigern der Arbeitszeit auf 5h/woche
 - wenige finden Zeit wirklich zu arbeiten
 - 2 Issues hätten fertig sein sollen, sind es aber beide noch nicht (ggf. auch weil zeit flexibel eingeteilt wurde)
 - organisation für pushen, issues und pull requests diskutiert
