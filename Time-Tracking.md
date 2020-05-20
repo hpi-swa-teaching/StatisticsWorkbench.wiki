@@ -8,10 +8,10 @@
 | Iyad              |          |          |          |         |         |         |         |         |         |          |          |         |         |         |
 
 
-| reale Zeit/geschätzte Zeit | Issue y | Issue y | Issue z | Issue a | Issue a | Issue b | issue b | issue b | issue b | issue b | issue b | issue b | issue b | issue b |
+| reale Zeit/geschätzte Zeit | [#82](https://github.com/hpi-swa-teaching/StatisticsWorkbench/issues/82) | Issue y | Issue z | Issue a | Issue a | Issue b | issue b | issue b | issue b | issue b | issue b | issue b | issue b | issue b |
 |----------------------------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|
 | Jonathan                   |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
 | Jost                       |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
 | David                      |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
-| Sandro                     |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
+| Sandro                     |     5/4|4/4    |         |         |         |         |         |         |         |         |         |         |         |         |         |
 | Iyad                       |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
