@@ -15,10 +15,10 @@ Bitte in der folgenden Tabelle eintragen, wie viele Stunden ihr in dieser Woche 
 
 Bitte in der folgenden Tabelle eintragen, wie lange ihr an einem Issue gearbeitet habt. Wir rechnen in pair Programming Stunden. Markiert die Stundenanzahl in der Form *gearbeitete Zeit/geschätzte Zeit*. Falls ihr über mehrere Sprints an einem Issue gearbeitet habt, dann markiert dies mit einem - (Bsp. Woche 1 5 Stunden, Woche 2 4 Stunden wird zu 5-4).
 
-| reale Zeit/geschätzte Zeit | [#82](https://github.com/hpi-swa-teaching/StatisticsWorkbench/issues/82) | Issue y | Issue z | Issue a | Issue a | Issue b | issue b | issue b | issue b | issue b | issue b | issue b | issue b | issue b |
+| reale Zeit/geschätzte Zeit | [#82](https://github.com/hpi-swa-teaching/StatisticsWorkbench/issues/82) | [#84](https://github.com/hpi-swa-teaching/StatisticsWorkbench/issues/84) | Issue z | Issue a | Issue a | Issue b | issue b | issue b | issue b | issue b | issue b | issue b | issue b | issue b |
 |----------------------------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|---------|
 | Jonathan                   |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
 | Jost                       |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
 | David                      |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
-| Sandro                     |     5/4-4/4    |         |         |         |         |         |         |         |         |         |         |         |         |         |
+| Sandro                     |     5/4-4/4    |    2,5/3     |         |         |         |         |         |         |         |         |         |         |         |         |
 | Iyad                       |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
