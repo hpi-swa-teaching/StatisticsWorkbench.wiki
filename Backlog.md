@@ -1,6 +1,11 @@
 # Retro 13.05.2020
-- erster Issue bearbeitet
-- ein Team war von Codebasis verwirrt
+- ein Issue zur Hälfte bearbeitet
+- ein Team war von Codebasis verwirrt, kein Fortschritt bei Issue
+- Unklarheit, wie viel jeder arbeiten sollte
+- Planning Poker hat (zu) lange gedauert
+- Teamfindung bei Pair Programming läuft noch nicht optimal
+- Verwirrung bei Aufteilung der Arbeit
+- Festlegen auf Check-Ins und Retros
 - Zeitschätzungen waren zu gering, Einarbeitung aufwendiger als erwartet
 - wir versuchen, unsere Kommunikation auf die Retro zu fokussieren und weniger in der Telegram-Gruppe zu schreiben
 - als zweite Praktik wenden wir XXX an
@@ -10,9 +15,11 @@
 - wir schätzen die User Stories neu => beim nächsten Mal vor Kunden-/Tutorentreffen
 
 # Tutorentreffen 13.05.2020
+- Arbeitszeit auf 5 h/Woche gesteigert => Budget von 12.5 PP-h/Woche
 - wir gucken uns [Tests in Squeak](https://hierkönnteihrlinkstehen.de "Präsentationsfolien") an
 
 # Retro 20.05.2020
+- einige berichten von Arbeitsüberlastung durch andere Vorlesungen, weshalb wenig an Issues gearbeitet wurde
 - wir führen ab jetzt eine Historie über Entscheidungen in Form dieses [Backlogs](https://github.com/hpi-swa-teaching/StatisticsWorkbench/wiki/Backlog "Definition Rekursion: siehe Rekursion")
   - Protokollant wechselt durch
 - wir übernehmen die [Coding Standards](https://github.com/hpi-swa-teaching/StatisticsWorkbench/wiki/Backlog) und passen sie ggf. an
