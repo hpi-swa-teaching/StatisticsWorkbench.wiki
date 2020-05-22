@@ -2,7 +2,7 @@
 - ein Issue zur Hälfte bearbeitet
 - ein Team war von Codebasis verwirrt, kein Fortschritt bei Issue
 - Unklarheit, wie viel jeder arbeiten sollte
-- Planning Poker hat (zu) lange gedauert
+- Planning Poker hat (zu) lange gedauert => Zeitlimit von 5 min/Story setzen
 - Teamfindung bei Pair Programming läuft noch nicht optimal
 - Verwirrung bei Aufteilung der Arbeit
 - Festlegen auf Check-Ins und Retros
@@ -26,6 +26,6 @@
 - wir führen Statistik über unsere Arbeitszeit und die Genauigkeit unserer Schätzungen: [Time Tracking](https://github.com/hpi-swa-teaching/StatisticsWorkbench/wiki/Time-Tracking)
 - einen geteilten Kalender halten nicht alle für notwendig, weshalb wir ihn nicht einführen
 - für Pull Requests sind Reviews verpflichtend
-  - Pair-Programming-Team teil einen Reviewer zu
+  - Pair-Programming-Team teilt einen Reviewer zu
   - Reviewer arbeitet Änderungen durch und wendet sich bei Rückfragen ans Team
 - wir treffen uns wöchentlich von 13:45 bis 14:15 für eine Retro und zum allgemeinen Teambuilding
