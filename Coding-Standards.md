@@ -8,7 +8,8 @@
 * Leerzeichen bei Variablendeklaration | var | 
 * Leerzeile nach Variablendeklaration
 * kein Punkt nach der letzten Anweisung innerhalb von [ ]
-* Leerzeile nach Methodennamen bzw. Deklaration der Methodenvariablen 
+* Leerzeile nach Methodennamen bzw. Deklaration der Methodenvariablen
+* einzelne Leerzeile am Ende von Methoden oder Dokumenten
 * Leerzeichen um @
 * Klammern um Points, zB: (69 @ 42)
 * Leerzeichen um Rechenzeichen (außer bei Brüchen /)
