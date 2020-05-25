@@ -20,5 +20,5 @@ Bitte in der folgenden Tabelle eintragen, wie lange ihr an einem Issue gearbeite
 | Jonathan                   |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
 | Jost                       |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
 | David                      |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
-| Sandro                     |     5/4-4/4    |    2,5/3     |         |         |         |         |         |         |         |         |         |         |         |         |
+| Sandro                     |     5/4-4/4-2/0    |    2,5/3     |         |         |         |         |         |         |         |         |         |         |         |         |
 | Iyad                       |         |         |         |         |         |         |         |         |         |         |         |         |         |         |
