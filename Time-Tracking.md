@@ -8,7 +8,7 @@ Bitte in der folgenden Tabelle eintragen, wie viele Stunden ihr in dieser Woche 
 | Jonathan          |          |          |          |         |         |         |         |         |         |          |          |         |         |         |
 | Jost              |          |          |          |         |         |         |         |         |         |          |          |         |         |         |
 | David             |          |     1,5     |     6     |         |         |         |         |         |         |          |          |         |         |         |
-| Sandro            |    3,5      |     5,5     |     3     |         |         |         |         |         |         |          |          |         |         |         |
+| Sandro            |    3,5      |     5,5     |     5     |         |         |         |         |         |         |          |          |         |         |         |
 | Iyad              |          |          |          |         |         |         |         |         |         |          |          |         |         |         |
 
 # Wie lange habt ihr an Issue x gearbeitet?
