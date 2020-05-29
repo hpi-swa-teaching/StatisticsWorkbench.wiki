@@ -50,14 +50,14 @@
 
 # 03.06.
 ## Retro
-- Sollte jeder seine entwickelten Features selbst vorstellen und für die Features verantwortlich sein?
-- Nehmen wir Feature Requests von außen entgegen? Issues selbst erstellen oder Kommunikation nur über Theresa?
 - Verantwortlichkeiten zuteilen:
   - Moderation Retro: Sandro
   - Überblick (Todo, Backlog): Jonathan
   - Moderation Planning Poker: ?
   - User Stories bearbeiten/organisieren: ?
-- Issues von außen erlauben oder alles über Theresa?
-- Workflow für git festlegen (GitFlow, GitHub Flow, ...)
+- bis Mi abends für Issue selbst assignen, sonst wird zugeteilt => Klarheit, ob der eigene Issue alleine bearbeitet werden soll
+- Sollte jeder seine entwickelten Features selbst vorstellen und für die Features verantwortlich sein?
+- Nehmen wir Feature Requests von außen entgegen? Issues selbst erstellen oder Kommunikation nur über Theresa?
 - Vorschlag für Skala zum Schätzen: Abitur, Bachelor, Master, Doktor, Professor
 - Wie setzen wir Refactoring um?
+- Workflow für git festlegen (GitFlow, GitHub Flow, ...)
