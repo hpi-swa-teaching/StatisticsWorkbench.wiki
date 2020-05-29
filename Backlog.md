@@ -36,15 +36,30 @@
 ## Retro
 - erste Features sind fertig
 - Kreuzung am Ursprung bei negativen Werten noch nicht möglich, deutlich aufwendiger
-- Repo halb kaputt, Sandro war's
+- Repo halb kaputt, Sandro war's ;)
+- Zweite Praktik: Collective Code Ownership
 
 ## Kundentreffen
-- Vorstellung der neuen Features suboptimal
-- jeder ist für die Vorstellung seines eigenen Features zuständig?
+- Vorstellung der neuen Features lief suboptimal (Repo kaputt)
+- erste Features abgenommen 🎉 
 
 ## Tutorentreffen 
 - Refactoring-Pratik soll jetzt eingebracht werden => Umsetzung planen
-- Feature Request von außen
-- Workflow als Team festlegen
-- neue Skala zum Schätzen vorgeschlagen: Abitur, Bachelor, Master, Doktor, Professor => Zeitaufwand überlegen
-- Zuständigkeiten klar verteilen: Moderation Planning Poker, Backlog, Bearbeitung von User Stories
+- Feature Request von außen => wie damit umgehen?
+- Workflow für git (GitFlow, GitHub Flow, ...)
+- nicht mehr mit Stunden schätzen
+- Zuständigkeiten klar verteilen
+
+# 03.06.
+## Retro
+- Sollte jeder seine entwickelten Features selbst vorstellen und dafür verantwortlich sein?
+- Nehmen wir Feature Requests von außen entgegen? Issues selbst erstellen oder Kommunikation nur über Theresa?
+- Verantwortlichkeiten zuteilen:
+  - Moderation Retro: Sandro
+  - Überblick (Todo, Backlog): Jonathan
+  - Moderation Planning Poker: ?
+  - User Stories bearbeiten/organisieren: ?
+- Issues von außen erlauben oder alles über Theresa?
+- Workflow für git als Team festlegen (GitFlow, GitHub Flow, ...)
+- Vorschlag für Skala zum Schätzen: Abitur, Bachelor, Master, Doktor, Professor
+- Wie setzen wir Refactoring um?
