@@ -61,3 +61,4 @@
 - Vorschlag für Skala zum Schätzen: Abitur, Bachelor, Master, Doktor, Professor
 - Wie setzen wir Refactoring um?
 - Workflow für git festlegen (GitFlow, GitHub Flow, ...)
+- Organisieren wir die Issues zusätzlich anhand der GitHub-Meilensteine?
