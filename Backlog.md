@@ -62,3 +62,6 @@
 - Wie setzen wir Refactoring um?
 - Workflow für git festlegen (GitFlow, GitHub Flow, ...)
 - Organisieren wir die Issues zusätzlich anhand der GitHub-Meilensteine?
+- Pull Requests
+  - Erklärung (Beispiel, Screenshots, ...) als Kommentar hinzufügen
+  - Reviewer zusätzlich per Telegram anschreiben 
