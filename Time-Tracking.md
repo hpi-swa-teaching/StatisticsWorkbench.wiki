@@ -5,7 +5,7 @@ Bitte in der folgenden Tabelle eintragen, wie lange ihr in dieser Woche gearbeit
 |  | Woche 1  | Woche 2  | Woche 3  | Woche 4 | woche 5 | Woche 6 | woche 7 | Woche 8 | woche 9 | Woche 10 | Woche 11 | issue b | issue b | issue b |
 | Jonathan          |          |          |          |         |         |         |         |         |         |          |          |         |         |         |
 | Jost              |          |          |          |         |         |         |         |         |         |          |          |         |         |         |
-| David             |          |     1,5     |     6,5     |    1,5     |         |         |         |         |         |          |          |         |         |         |
+| David             |          |     1,5     |     6,5     |    2,5     |         |         |         |         |         |          |          |         |         |         |
 | Sandro            |    3,5      |     5,5     |     10     |     3    |         |         |         |         |         |          |          |         |         |         |
 | Iyad              |          |          |          |         |         |         |         |         |         |          |          |         |         |         |
 
