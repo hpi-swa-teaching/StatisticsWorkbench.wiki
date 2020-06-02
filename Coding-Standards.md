@@ -46,6 +46,7 @@ PieChart new
   ifTrue: [datasetName := 'Dataset', self datasetCount]
   ifFalse: [datasetName := aName].
 ```
+---
 
 ## English Version
 
@@ -101,5 +102,5 @@ PieChart new
 
 template: dd/mm/yy - changes
 
-* 23/05/20 - added 'single empty line at the end of the method or document'
 * 02/06/20 - changed layout, added categories for better readability, added english version
+* 23/05/20 - added 'single empty line at the end of the method or document'
