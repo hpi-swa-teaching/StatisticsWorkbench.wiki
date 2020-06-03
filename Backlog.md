@@ -56,6 +56,8 @@
 
 # 03.06.
 ## Retro
+- [Coding Standards](https://github.com/hpi-swa-teaching/StatisticsWorkbench/wiki/Coding-Standards) wurden überarbeitet
+- [Time Tracking](https://cryptpad.fr/sheet/#/2/sheet/edit/aD5zTLJjkz0k-PuZv0JaG35+/) wurde überarbeitet
 - Verantwortlichkeiten zuteilen:
   - Moderation Retro: Sandro
   - Überblick (Todo, Backlog): Jonathan
