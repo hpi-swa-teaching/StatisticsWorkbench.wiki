@@ -3,6 +3,7 @@
 - [20.05.](#2005)
 - [27.05.](#2705)
 - [03.06.](#0306)
+- [10.06.](#1006)
 
 # 13.05.
 ## Retro
@@ -81,6 +82,7 @@
 # 10.06.
 ## Retro
 - aktive und noch nicht bearbeitete User Stories neu schätzen (Spalten *Geschätzt* bis *Warten auf Abnahme* im [Board](https://github.com/hpi-swa-teaching/StatisticsWorkbench/projects/1))
+- Sollen wir für die Branches Präfixe verwenden?
 
 ## Kundentreffen
 
