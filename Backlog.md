@@ -61,15 +61,19 @@
 - Verantwortlichkeiten zuteilen:
   - Moderation Retro: Sandro
   - Überblick (Todo, Backlog): Jonathan
-  - Moderation Planning Poker: ?
-  - User Stories bearbeiten/organisieren: ?
+  - Moderation Planning Poker: Iyad
+  - User Stories bearbeiten/organisieren: Jost
 - bis Mi abends für Issue selbst assignen, sonst wird zugeteilt => Klarheit, ob der eigene Issue alleine bearbeitet werden soll
-- Sollte jeder seine entwickelten Features selbst vorstellen und für die Features verantwortlich sein?
-- Nehmen wir Feature Requests von außen entgegen? Issues selbst erstellen oder Kommunikation nur über Theresa?
-- Vorschlag für Skala zum Schätzen: Abitur, Bachelor, Master, Doktor, Professor
-- Wie setzen wir Refactoring um?
-- Workflow für git festlegen (GitFlow, GitHub Flow, ...)
-- Organisieren wir die Issues zusätzlich anhand der GitHub-Meilensteine?
+- Teams sind verantwortlich, dass Issue vor Kundentreffen auf Dev-Branch landet, Backup bereithalten
+- Issues dürfen von Außenstehenden erstellt werden, Rückfragen und Abnahme laufen durch Theresa
+- neue Skala zum Schätzen: Abitur, Bachelor, Master, Doktor, Professor
+- Refactoring umsetzen
+  - im Review ist das Refactoring integriert
+  - **aktiv** beim Bearbeiten der User Stories, wenn uns Stellen im Code auffallen
+  - dedizierte Refactoring-Session? => Theresa fragen
+- als Workflow legen wir uns auf GitHub Flow (Abwandlung) fest
+- Organisieren wir die Issues zusätzlich anhand der GitHub-Meilensteine
 - Pull Requests
-  - Erklärung (Beispiel, Screenshots, ...) als Kommentar hinzufügen
-  - Reviewer zusätzlich per Telegram anschreiben 
+  - High-Level-Erklärung (Beispiel, Screenshots, ...) als Kommentar hinzufügen: Was war das Problem? Wie testen?
+  - am besten *zusätzlich* Example schreiben
+  - Reviewer zusätzlich per Telegram benachrichtigen
