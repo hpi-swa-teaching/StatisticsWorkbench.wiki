@@ -58,22 +58,31 @@
 ## Retro
 - [Coding Standards](https://github.com/hpi-swa-teaching/StatisticsWorkbench/wiki/Coding-Standards) wurden überarbeitet
 - [Time Tracking](https://cryptpad.fr/sheet/#/2/sheet/edit/aD5zTLJjkz0k-PuZv0JaG35+/) wurde überarbeitet
-- Verantwortlichkeiten zuteilen:
+- Verantwortlichkeiten:
   - Moderation Retro: Sandro
   - Überblick (Todo, Backlog): Jonathan
   - Moderation Planning Poker: Iyad
   - User Stories bearbeiten/organisieren: Jost
 - bis Mi abends für Issue selbst assignen, sonst wird zugeteilt => Klarheit, ob der eigene Issue alleine bearbeitet werden soll
-- Teams sind verantwortlich, dass Issue vor Kundentreffen auf Dev-Branch landet, Backup bereithalten
+- Teams sind verantwortlich, dass Issue vor Kundentreffen auf Dev-Branch landet und halten ein Backup bereit
 - Issues dürfen von Außenstehenden erstellt werden, Rückfragen und Abnahme laufen durch Theresa
-- neue Skala zum Schätzen: Abitur, Bachelor, Master, Doktor, Professor
+- neue Skala zum Schätzen: Abitur, Bachelor, Master, Doktor, Professor => Issue-Tag
 - Refactoring umsetzen
   - im Review ist das Refactoring integriert
   - **aktiv** beim Bearbeiten der User Stories, wenn uns Stellen im Code auffallen
   - dedizierte Refactoring-Session? => Theresa fragen
-- als Workflow legen wir uns auf GitHub Flow (Abwandlung) fest
-- Organisieren wir die Issues zusätzlich anhand der GitHub-Meilensteine
+- als Workflow legen wir uns auf GitHub Flow (leicht modifiziert) fest
+- wir organisieren die Issues zusätzlich durch GitHub-Meilensteine => Issue-Tag
 - Pull Requests
   - High-Level-Erklärung (Beispiel, Screenshots, ...) als Kommentar hinzufügen: Was war das Problem? Wie testen?
-  - am besten *zusätzlich* Example schreiben
+  - am besten *zusätzlich* ein Example schreiben
   - Reviewer zusätzlich per Telegram benachrichtigen
+
+# 10.06.
+## Retro
+- aktive und noch nicht bearbeitete User Stories neu schätzen (Spalten *Geschätzt* bis *Warten auf Abnahme* im [Board](https://github.com/hpi-swa-teaching/StatisticsWorkbench/projects/1))
+
+## Kundentreffen
+
+## Tutorentreffen
+- wie übersetzen wir die Komplexitätskategorien der Skala in Stunden?
