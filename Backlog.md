@@ -83,6 +83,8 @@
 ## Retro
 - aktive und noch nicht bearbeitete User Stories neu schätzen (Spalten *Geschätzt* bis *Warten auf Abnahme* im [Board](https://github.com/hpi-swa-teaching/StatisticsWorkbench/projects/1))
 - Sollen wir für die Branches Präfixe verwenden?
+- Leerzeile am Dateiende wirklich sinnvoll? Alle Dateien anpassen?
+- Sollen alle ein Profilbild auf GitHub einstellen?
 
 ## Kundentreffen
 
