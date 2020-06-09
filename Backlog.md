@@ -71,7 +71,6 @@
 - Refactoring umsetzen
   - im Review ist das Refactoring integriert
   - **aktiv** beim Bearbeiten der User Stories, wenn uns Stellen im Code auffallen
-  - dedizierte Refactoring-Session? => Theresa fragen
 - als Workflow legen wir uns auf GitHub Flow (leicht modifiziert) fest
 - wir organisieren die Issues zusätzlich durch GitHub-Meilensteine => Issue-Tag
 - Pull Requests
@@ -83,10 +82,12 @@
 ## Retro
 - aktive und noch nicht bearbeitete User Stories neu schätzen (Spalten *Geschätzt* bis *Warten auf Abnahme* im [Board](https://github.com/hpi-swa-teaching/StatisticsWorkbench/projects/1))
 - Sollen wir für die Branches Präfixe verwenden?
-- Leerzeile am Dateiende wirklich sinnvoll? Alle Dateien anpassen?
+- Leerzeile am Dateiende sinnvoll? Alle Dateien anpassen?
 - Sollen alle ein Profilbild auf GitHub einstellen?
+- Soll jeder seine Stunden bis Mi Abend eingetragen haben müssen?
 
 ## Kundentreffen
 
 ## Tutorentreffen
 - wie übersetzen wir die Komplexitätskategorien der Skala in Stunden?
+- Dedizierte Refactoring-Session?
