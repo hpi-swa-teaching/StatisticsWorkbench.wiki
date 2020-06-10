@@ -4,6 +4,7 @@
 - [27.05.](#2705)
 - [03.06.](#0306)
 - [10.06.](#1006)
+- [17.06.](#1706)
 
 # 13.05.
 ## Retro
@@ -66,7 +67,7 @@
   - User Stories bearbeiten/organisieren: Jost
 - bis Mi abends für Issue selbst assignen, sonst wird zugeteilt => Klarheit, ob der eigene Issue alleine bearbeitet werden soll
 - Teams sind verantwortlich, dass Issue vor Kundentreffen auf Dev-Branch landet und halten ein Backup bereit
-- Issues dürfen von Außenstehenden erstellt werden, Rückfragen und Abnahme laufen durch Theresa
+- Issues dürfen von Außenstehenden erstellt werden, Rückfragen über Issue-Kommentare, Abnahme durch Kunde
 - neue Skala zum Schätzen: Abitur, Bachelor, Master, Doktor, Professor => Issue-Tag
 - Refactoring umsetzen
   - im Review ist das Refactoring integriert
@@ -80,14 +81,38 @@
 
 # 10.06.
 ## Retro
-- aktive und noch nicht bearbeitete User Stories neu schätzen (Spalten *Geschätzt* bis *Warten auf Abnahme* im [Board](https://github.com/hpi-swa-teaching/StatisticsWorkbench/projects/1))
-- Sollen wir für die Branches Präfixe verwenden?
-- Leerzeile am Dateiende sinnvoll? Alle Dateien anpassen?
-- Sollen alle ein Profilbild auf GitHub einstellen?
-- Soll jeder seine Stunden bis Mi Abend eingetragen haben müssen?
+- aktive und noch nicht bearbeitete User Stories im [Board](https://github.com/hpi-swa-teaching/StatisticsWorkbench/projects/1) neu geschätzt
+- Branches ohne Initialien-Präfix und ohne `origin/`
+- Leerzeile am Dateiende wird beibehalten (Inkonsistenz bereits durch Legacy-Projekt vorhanden)
+- jeder soll bis zum nächsten Treffen ein Profilbild auf GitHub einstellen => bessere Unterscheidbarkeit
+- jeder soll seine Stunden bis Mi abends im [CryptPad](https://cryptpad.fr/sheet/#/2/sheet/edit/aD5zTLJjkz0k-PuZv0JaG35+/) eingetragen haben
+
+## Kundentreffen
+- Examples sind sehr hilfreich
+- wenn vorher fertig: mit Kunde sprechen statt irgendeine User Story anzufangen
+- neue User Stories aus Wünschen direkt erstellen und vorlegen
+
+## Tutorentreffen
+- neue Metriken
+  - Stories pro Sprint
+  - Komplexität richtig geschätzt?
+  - Outlier notieren
+- Refactoring
+  - am elegantesten: in User Story einbauen
+  - Budget für eine Woche ggf. reduzieren (dem Kunden erklären)
+  - Regeln aufstellen
+  - Vorlesung dazu angucken (Was sagt Kent dazu?)
+- Coding Standards
+  - Fehler direkt fixen, wenn wir sie sehen
+  - Kosten <=> Nutzen abwägen
+
+# 17.06.
+## Retro
+- Vortragsideen sammeln: [Folien](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/)
+- Budget für Sprint 5 reduzieren, um den Vortrag vorzubereiten?
+- Wie hat die Komplexität gestimmt?
+- Über was reden wir im Vortrag bzgl. Refactoring?
 
 ## Kundentreffen
 
 ## Tutorentreffen
-- wie übersetzen wir die Komplexitätskategorien der Skala in Stunden?
-- Dedizierte Refactoring-Session?
