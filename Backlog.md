@@ -108,11 +108,14 @@
 
 # 17.06.
 ## Retro
-- Vortragsideen sammeln: [Folien](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/)
-- Budget für Sprint 5 reduzieren, um den Vortrag vorzubereiten?
 - Wie hat die Komplexität gestimmt?
+- Budget für Sprint 5 reduzieren, um den Vortrag vorzubereiten?
+- Coding Standards: neue Zeile am Ende aller Methoden einfügen
 - Über was reden wir im Vortrag bzgl. Refactoring?
-
-## Kundentreffen
-
-## Tutorentreffen
+- Vortragsideen sammeln: [Folien](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/)
+  - Anforderungen an das Softwaresystem
+  - Architektur und Funktionsweise des Gesamtsystems
+  - zugrunde gelegter Entwicklungsprozess sowie vorgenommene Anpassungen
+  - Konsequenzen der vorgenommenen Anpassungen (im System und im Prozess)
+  - Metriken und Projektverlauf
+  - zusammenfassende Bewertung des Projekts
