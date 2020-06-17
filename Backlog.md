@@ -5,6 +5,7 @@
 - [03.06.](#0306)
 - [10.06.](#1006)
 - [17.06.](#1706)
+- [24.06.](#2406)
 
 # 13.05.
 ## Retro
@@ -108,14 +109,20 @@
 
 # 17.06.
 ## Retro
-- Wie hat die Komplexität gestimmt?
-- Budget für Sprint 5 reduzieren, um den Vortrag vorzubereiten?
-- Coding Standards: neue Zeile am Ende aller Methoden einfügen
-- Über was reden wir im Vortrag bzgl. Refactoring?
-- Vortragsideen sammeln: [Folien](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/)
-  - Anforderungen an das Softwaresystem
-  - Architektur und Funktionsweise des Gesamtsystems
-  - zugrunde gelegter Entwicklungsprozess sowie vorgenommene Anpassungen
-  - Konsequenzen der vorgenommenen Anpassungen (im System und im Prozess)
-  - Metriken und Projektverlauf
-  - zusammenfassende Bewertung des Projekts
+- Skala hat gut gepasst, Schätzen lief angenehmer als vorher
+- David korrigiert alle Methoden und passt sie unseren Coding Standards an
+- fertige User Stories bis Mi 12:00 an Sandro schicken (dann an Kunde) => Kundentreffen beschleunigen
+- Vortrag
+  - erste Inhalte für den [Vortrag](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) gesammelt
+  - Trennung von Folieninhalt und Rednernotizen beachten
+  - Verantworlichkeit für Folien aufgeteilt => bis So ausarbeiten
+
+# 24.06.
+## Retro
+- Vortragsinhalte durchgehen
+
+## Kundentreffen
+- Budget für Sprint leicht reduzieren (wegen Vortrag)
+- Vortragsinhalte durchgehen
+
+## Tutorentreffen
