@@ -109,7 +109,7 @@
 # 17.06.
 ## Team
 - Skala hat gut gepasst, Schätzen lief angenehmer als vorher
-- David korrigiert alle Methoden und passt sie unseren Coding Standards an
+- David und Jonathan korrigieren alle Methoden und passt sie unseren Coding Standards an (`general-refactoring`)
 - fertige User Stories bis Mi 12:00 an Sandro schicken (dann an Kunde) => Kundentreffen beschleunigen
 - Vortrag
   - erste Inhalte für den [Vortrag](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) gesammelt
@@ -118,8 +118,8 @@
 
 # 24.06.
 ## Team
-- Vortragsinhalte durchgehen
-- Leerzeile vor `^` als Coding Standard aufnehmen?
+- [Vortragsinhalte](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) durchgehen
+- Leerzeile vor `^` als Coding Standard aufgenommen
 
 ## Kunde
 - Budget für Sprint leicht reduzieren (wegen Vortrag)
