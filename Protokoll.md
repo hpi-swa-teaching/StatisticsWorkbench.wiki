@@ -8,27 +8,26 @@
 - [24.06.](#2406)
 
 # 13.05.
-## Retro
-- ein Issue zur Hälfte bearbeitet
+## Team
 - ein Team war von Codebasis verwirrt, kein Fortschritt bei Issue
 - Unklarheit, wie viel jeder arbeiten sollte
 - Planning Poker hat (zu) lange gedauert => Zeitlimit von 5 min/Story setzen
 - Teamfindung bei Pair Programming läuft noch nicht optimal
 - Verwirrung bei Aufteilung der Arbeit
-- Festlegen auf Check-Ins und Retros
+- wir machen Check-Ins und Retros
 - Zeitschätzungen waren zu gering, Einarbeitung aufwendiger als erwartet
 - wir versuchen, unsere Kommunikation auf die Retro zu fokussieren und weniger in der Telegram-Gruppe zu schreiben
 
-## Kundentreffen
+## Kunde
 - kein neues Feature vorstellbar
 - wir schätzen die User Stories neu => beim nächsten Mal vor Kunden-/Tutorentreffen
 
-## Tutorentreffen
+## Tutor
 - Arbeitszeit auf 5 h/Woche gesteigert => Budget von 12 PP-h/Woche
 - wir gucken uns Tests in Squeak an
 
 # 20.05.
-## Retro
+## Team
 - einige berichten von Arbeitsüberlastung durch andere Vorlesungen, weshalb wenig an Issues gearbeitet wurde
 - wir führen ab jetzt eine Historie über Entscheidungen in Form dieses [Backlogs](https://github.com/hpi-swa-teaching/StatisticsWorkbench/wiki/Backlog "Definition Rekursion: siehe Rekursion")
 - wir übernehmen die [Coding Standards](https://github.com/hpi-swa-teaching/StatisticsWorkbench/wiki/Backlog) und passen sie ggf. an
@@ -40,17 +39,17 @@
 - wir treffen uns wöchentlich von 13:45 bis 14:15 für eine Retro und zum allgemeinen Teambuilding
 
 # 27.05.
-## Retro
+## Team
 - erste Features sind fertig
 - Kreuzung am Ursprung bei negativen Werten noch nicht möglich, deutlich aufwendiger als erwartet
 - Repo halb kaputt, Sandro war's 😉 
 - Zweite Praktik: Collective Code Ownership (wir reviewen sowieso schon jeden Pull Request)
 
-## Kundentreffen
+## Kunde
 - Vorstellung der neuen Features lief suboptimal (Repo kaputt)
 - erste Features abgenommen 🎉 
 
-## Tutorentreffen 
+## Tutor 
 - Refactoring-Pratik soll jetzt eingebracht werden => Umsetzung planen
 - Feature Request von außen => Wie damit umgehen?
 - Workflow für git festlegen => Welchen?
@@ -58,7 +57,7 @@
 - Verantwortlichkeiten klar verteilen => Wer ist für was verantwortlich?
 
 # 03.06.
-## Retro
+## Team
 - [Coding Standards](https://github.com/hpi-swa-teaching/StatisticsWorkbench/wiki/Coding-Standards) wurden überarbeitet
 - [Time Tracking](https://cryptpad.fr/sheet/#/2/sheet/edit/aD5zTLJjkz0k-PuZv0JaG35+/) wurde überarbeitet
 - Verantwortlichkeiten:
@@ -81,19 +80,19 @@
   - Reviewer zusätzlich per Telegram benachrichtigen
 
 # 10.06.
-## Retro
+## Team
 - aktive und noch nicht bearbeitete User Stories im [Board](https://github.com/hpi-swa-teaching/StatisticsWorkbench/projects/1) neu geschätzt
 - Branches ohne Initialien-Präfix und ohne `origin/`
 - Leerzeile am Dateiende wird beibehalten (Inkonsistenz bereits durch Legacy-Projekt vorhanden)
 - jeder soll bis zum nächsten Treffen ein Profilbild auf GitHub einstellen => bessere Unterscheidbarkeit
 - jeder soll seine Stunden bis Mi abends im [CryptPad](https://cryptpad.fr/sheet/#/2/sheet/edit/aD5zTLJjkz0k-PuZv0JaG35+/) eingetragen haben
 
-## Kundentreffen
+## Kunde
 - Examples sind sehr hilfreich
 - wenn vorher fertig: mit Kunde sprechen statt irgendeine User Story anzufangen
 - neue User Stories aus Wünschen direkt erstellen und vorlegen
 
-## Tutorentreffen
+## Tutor
 - neue Metriken
   - Stories pro Sprint
   - Komplexität richtig geschätzt?
@@ -108,7 +107,7 @@
   - Kosten <=> Nutzen abwägen
 
 # 17.06.
-## Retro
+## Team
 - Skala hat gut gepasst, Schätzen lief angenehmer als vorher
 - David korrigiert alle Methoden und passt sie unseren Coding Standards an
 - fertige User Stories bis Mi 12:00 an Sandro schicken (dann an Kunde) => Kundentreffen beschleunigen
@@ -118,11 +117,12 @@
   - Verantworlichkeit für Folien aufgeteilt => bis So ausarbeiten
 
 # 24.06.
-## Retro
+## Team
 - Vortragsinhalte durchgehen
+- Leerzeile vor `^` als Coding Standard aufnehmen?
 
-## Kundentreffen
+## Kunde
 - Budget für Sprint leicht reduzieren (wegen Vortrag)
 - Vortragsinhalte durchgehen
 
-## Tutorentreffen
+## Tutor
