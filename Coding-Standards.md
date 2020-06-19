@@ -14,7 +14,7 @@
 
 * Leerzeile nach Methodennamen bzw. Deklaration der Methodenvariablen
 * Leerzeile nach Deklaration temporärer Variablen
-* einzelne Leerzeile am Ende von Methoden oder Dokumenten
+* einzelne Leerzeile am Ende von Methoden oder Dokumenten (i.e. eine einzelne Zeile ohne Leerzeichen oder Tabs)
 
 # Punktierung
 
