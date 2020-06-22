@@ -120,9 +120,11 @@
 ## Team
 - [Vortragsinhalte](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) durchgehen
 - Leerzeile vor `^` als Coding Standard aufgenommen
+- mehr Architektur: bei Coding und Reviews drauf Wert legen, mehr Refactorn, separates Treffen
+- auf Konsultation (29.06. 10:00) vorbereiten
 
 ## Kunde
 - Budget für Sprint leicht reduzieren (wegen Vortrag)
-- Vortragsinhalte durchgehen
 
 ## Tutor
+- Vortragsinhalte durchgehen
