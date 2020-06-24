@@ -83,8 +83,8 @@
 ## Team
 - aktive und noch nicht bearbeitete User Stories im [Board](https://github.com/hpi-swa-teaching/StatisticsWorkbench/projects/1) neu geschätzt
 - Branches ohne Initialien-Präfix und ohne `origin/`
-- Leerzeile am Dateiende wird beibehalten (Inkonsistenz bereits durch Legacy-Projekt vorhanden)
-- jeder soll bis zum nächsten Treffen ein Profilbild auf GitHub einstellen => bessere Unterscheidbarkeit
+- Leerzeile am Dateiende wird beibehalten
+- jeder soll bis zum nächsten Treffen ein Profilbild auf GitHub einstellen
 - jeder soll seine Stunden bis Mi abends im [CryptPad](https://cryptpad.fr/sheet/#/2/sheet/edit/aD5zTLJjkz0k-PuZv0JaG35+/) eingetragen haben
 
 ## Kunde
@@ -108,8 +108,7 @@
 
 # 17.06.
 ## Team
-- Skala hat gut gepasst, Schätzen lief angenehmer als vorher
-- David und Jonathan korrigieren alle Methoden und passt sie unseren Coding Standards an (`general-refactoring`)
+- Skala wird beibehalten
 - fertige User Stories bis Mi 12:00 an Sandro schicken (dann an Kunde) => Kundentreffen beschleunigen
 - Vortrag
   - erste Inhalte für den [Vortrag](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) gesammelt
@@ -118,8 +117,9 @@
 
 # 24.06.
 ## Team
+- alle Methoden entsprechen jetzt den Coding Standards
 - [Vortragsinhalte](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) durchgehen
-- Leerzeile vor `^` als Coding Standard aufgenommen
+- neuer Coding Standard: Leerzeile vor `^`, wenn letzte Zeile
 - mehr Architektur: bei Coding und Reviews drauf Wert legen, mehr Refactorn, separates Treffen
 - auf Konsultation (29.06. 10:00) vorbereiten
 
