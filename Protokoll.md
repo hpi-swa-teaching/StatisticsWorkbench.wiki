@@ -6,6 +6,7 @@
 - [10.06.](#1006)
 - [17.06.](#1706)
 - [24.06.](#2406)
+- [01.07.](#0107)
 
 # 13.05.
 ## Team
@@ -111,20 +112,28 @@
 - Skala wird beibehalten
 - fertige User Stories bis Mi 12:00 an Sandro schicken (dann an Kunde) => Kundentreffen beschleunigen
 - Vortrag
-  - erste Inhalte für den [Vortrag](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) gesammelt
+  - [Folien](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/)
   - Trennung von Folieninhalt und Rednernotizen beachten
   - Verantworlichkeit für Folien aufgeteilt => bis So ausarbeiten
 
 # 24.06.
 ## Team
 - alle Methoden entsprechen jetzt den Coding Standards
-- [Vortragsinhalte](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) durchgehen
 - neuer Coding Standard: Leerzeile vor `^`, wenn letzte Zeile
+- neuer Check-In: Gelerntes, Probleme, nächster Schritt
 - mehr Architektur: bei Coding und Reviews drauf Wert legen, mehr Refactorn, separates Treffen
-- auf Konsultation (29.06. 10:00) vorbereiten
+- [Vortrag](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) diesen Sa vorbereiten: roter Faden, Kohärenz, reflektieren, immer tiefgründig nach "Wieso" fragen?
 
 ## Kunde
-- Budget für Sprint leicht reduzieren (wegen Vortrag)
+- Budget für diesen Sprint auf Master, Master und Bachelor gesetzt
 
 ## Tutor
-- Vortragsinhalte durchgehen
+- Theresa guckt sich Vortrag nach unserem Treffen und vor der Konsultation an
+- Kommentar an Code-Abgabe: alle Dateien angefasst, aber nur Schönheitskorrektur und nicht architektonisches Refactoring
+
+# 01.07.
+## Team
+- Feedback aus Konsultation einarbeiten
+- Vortragende bestimmen
+- Folien finalisieren
+- Architektur-Refacoring planen: Was?, Wann?, Wie?
