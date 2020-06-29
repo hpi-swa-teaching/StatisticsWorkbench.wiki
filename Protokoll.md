@@ -135,6 +135,27 @@
 
 # Konsultation
 - Meeting mit Patrick Rein bezüglich Präsi
+- Datum, Veranstaltung, Gruppennummer auf Titelseite
+- visuelle Stories ggf. zusammenfassen für mehr Übersichtlichkeit
+- Folie 6 Dokumentation gut aber besser formulieren, oberste Anforderung nicht so (nicht sicher ob funktional noch qunatifizierbar) -> aber tzrotzdem Fair, Mittlere ohne Umwege besser formulieren (z.B. direkt)
+- Folie 7 API Teil ganz gut
+- Folie 9 Klassendiagramm Rollennamen, Kardinalitäten, Zentralere Klassen zentraler machen
+- Folie 10 Klammern weg, **ohne Data String machen sondern mit OrderedCollection**
+- Folie 11 auf Aktivitätsbalken achten, Balken beginnt erst wenn Pfeil reinkommt, gilt allgemein für Sequenzdiagramme. Folie 12 nicht so spannend. UpdateRasterSize Context beachten und deswegen Balken verlängern.
+- Folie 15ff Übersichtsansicht nutzen und Überschriften erweitern oder kurzer beschreibender Satz ganz oben
+- 17 inkonsistenz bei Stories, **die selbe Story nehmen**, Screenshot vom aktuellen Stand
+- 19 Trennfolie bei Refactoring
+- 20 kalter einsteig, zu viel Details. Zu Beginn refactoring und unser verständins davon erklären. Vielleicht schon theorie dort erklären
+- 21 dann wie umgesetzt zeigen. "Hier ein konkretes Beispiel und wie wir es gemacht haben". Von generisch zu konkret
+- 32 Wie wir es gemacht haben
+- 31 Highlighten was (für uns) wichtig
+- 32 **Beispiel aus Projekt einbringen** zum Beispiel zu mein code perfekt.
+- 35 SWALint kann diese Pyramide nicht rendern, kann aber alle metriken bestimmen. TestCoverage kann man bestimmen
+- 36 dazuschreiben ob gemessen oder geschätzt, tiefer auf die Zahlen eingehen, was sind die Schlussfolgerungen daraus
+- 37 Themen der Issues nicht klar, eher Themenblöcke wählen
+- 38 nicht ironisch verwenden
+- 40 Reflektieren, was wir gelernt haben. Was wollen wir beibehalten, was müssen wir grundlegend beibehalten. Was würden wir im BP anders machen? Was würde ich mir selbst für SWT raten? Digitales Semester nice. Warum war Team Arbeit geregelter? Konkret bleiben, da ghe tmehr. S.h. Beispielvorträge
+- Allgemein: genug material da, refactoring ist interessant, auf flow achten und auf gute überleitungen achten. Zuhörer nicht verlieren. Übt den Vortrag in Zoom setting. Zeitgefühl ist anders.
 
 # 01.07.
 ## Team
