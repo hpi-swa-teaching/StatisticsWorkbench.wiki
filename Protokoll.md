@@ -6,6 +6,7 @@
 - [10.06.](#1006)
 - [17.06.](#1706)
 - [24.06.](#2406)
+- [Konsultation](#Konsultation)
 - [01.07.](#0107)
 
 # 13.05.
@@ -130,6 +131,10 @@
 ## Tutor
 - Theresa guckt sich Vortrag nach unserem Treffen und vor der Konsultation an
 - Kommentar an Code-Abgabe: alle Dateien angefasst, aber nur Schönheitskorrektur und nicht architektonisches Refactoring
+
+
+# Konsultation
+- Meeting mit Patrick Rein bezüglich Präsi
 
 # 01.07.
 ## Team
