@@ -6,7 +6,7 @@
 - [10.06.](#1006)
 - [17.06.](#1706)
 - [24.06.](#2406)
-- [Konsultation](#Konsultation)
+- [29.06.](#0107)
 - [01.07.](#0107)
 
 # 13.05.
@@ -123,7 +123,7 @@
 - neuer Coding Standard: Leerzeile vor `^`, wenn letzte Zeile
 - neuer Check-In: Gelerntes, Probleme, nächster Schritt
 - mehr Architektur: bei Coding und Reviews drauf Wert legen, mehr Refactorn, separates Treffen
-- [Vortrag](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) diesen Sa vorbereiten: roter Faden, Kohärenz, reflektieren, immer tiefgründig nach "Wieso" fragen?
+- [Vortrag](https://cryptpad.fr/slide/#/2/slide/edit/UyCLPAQpFhVVFyuRqL2bTrLJ/) diesen Sa vorbereiten
 
 ## Kunde
 - Budget für diesen Sprint auf Master, Master und Bachelor gesetzt
@@ -132,34 +132,12 @@
 - Theresa guckt sich Vortrag nach unserem Treffen und vor der Konsultation an
 - Kommentar an Code-Abgabe: alle Dateien angefasst, aber nur Schönheitskorrektur und nicht architektonisches Refactoring
 
-
-# Konsultation
-- Meeting mit Patrick Rein bezüglich Präsi
-- Datum, Veranstaltung, Gruppennummer auf Titelseite
-- visuelle Stories ggf. zusammenfassen für mehr Übersichtlichkeit
-- Folie 6 Dokumentation gut aber besser formulieren, oberste Anforderung nicht so (nicht sicher ob funktional noch qunatifizierbar) -> aber tzrotzdem Fair, Mittlere ohne Umwege besser formulieren (z.B. direkt)
-- Folie 7 API Teil ganz gut
-- Folie 9 Klassendiagramm Rollennamen, Kardinalitäten, Zentralere Klassen zentraler machen
-- Folie 10 Klammern weg, **ohne Data String machen sondern mit OrderedCollection**
-- Folie 11 auf Aktivitätsbalken achten, Balken beginnt erst wenn Pfeil reinkommt, gilt allgemein für Sequenzdiagramme. Folie 12 nicht so spannend. UpdateRasterSize Context beachten und deswegen Balken verlängern.
-- Folie 15ff Übersichtsansicht nutzen und Überschriften erweitern oder kurzer beschreibender Satz ganz oben
-- 17 inkonsistenz bei Stories, **die selbe Story nehmen**, Screenshot vom aktuellen Stand
-- 19 Trennfolie bei Refactoring
-- 20 kalter einsteig, zu viel Details. Zu Beginn refactoring und unser verständins davon erklären. Vielleicht schon theorie dort erklären
-- 21 dann wie umgesetzt zeigen. "Hier ein konkretes Beispiel und wie wir es gemacht haben". Von generisch zu konkret
-- 32 Wie wir es gemacht haben
-- 31 Highlighten was (für uns) wichtig
-- 32 **Beispiel aus Projekt einbringen** zum Beispiel zu mein code perfekt.
-- 35 SWALint kann diese Pyramide nicht rendern, kann aber alle metriken bestimmen. TestCoverage kann man bestimmen
-- 36 dazuschreiben ob gemessen oder geschätzt, tiefer auf die Zahlen eingehen, was sind die Schlussfolgerungen daraus
-- 37 Themen der Issues nicht klar, eher Themenblöcke wählen
-- 38 nicht ironisch verwenden
-- 40 Reflektieren, was wir gelernt haben. Was wollen wir beibehalten, was müssen wir grundlegend beibehalten. Was würden wir im BP anders machen? Was würde ich mir selbst für SWT raten? Digitales Semester nice. Warum war Team Arbeit geregelter? Konkret bleiben, da ghe tmehr. S.h. Beispielvorträge
-- Allgemein: genug material da, refactoring ist interessant, auf flow achten und auf gute überleitungen achten. Zuhörer nicht verlieren. Übt den Vortrag in Zoom setting. Zeitgefühl ist anders.
-
 # 01.07.
 ## Team
-- Feedback aus Konsultation einarbeiten
-- Vortragende bestimmen
-- Folien finalisieren
+- Vortrag
+  - Präsentierende: Jonathan, Jost, Iyad
+  - Probe 1: Folien aufteilen, Zeit festlegen (Fr, 03.07. 13:30)
+  - Probe 2: Generalprobe (Mi, 08.07. 15:00), Theresa einladen
+
+# 15.07.
 - Architektur-Refacoring planen: Was?, Wann?, Wie?
