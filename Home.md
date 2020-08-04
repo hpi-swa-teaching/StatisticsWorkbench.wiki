@@ -1,18 +1,3 @@
-# Allgemeines
-* Fokus auf Techniken, Best Practices, XP, Reflexion, ...
-* kontinuierlich reflektieren
-* Funktionalität, Usability, Stabilität statt viele Features
-* nicht zu viel arbeiten -> Schätzen lernen und Genauigkeit nachhalten
-* feste Termine zum gemeinsamen Programmieren empfohlen
-* früh mit messen anfangen
-* Arbeitszeit tracken
-* Refactoring von Anfang an berücksichtigen
+### Willkommen beim StatisticsWorkbench-Wiki!
 
-# Reflexion
-* Metriken
-  * Zeitschätzungen
-  * Arbeitszeit
-  * Commits
-* Gegenüberstellung Kommunikation/Meta <-> Programmieren
-* Zeitaufwand gleichmäßig aufgeteilt?
-* Was lief (nicht) gut? Wie wollen wir es verbessern?
+Wir haben **custom coding standards** verwendet, man findet sie [HIER](https://github.com/hpi-swa-teaching/StatisticsWorkbench/wiki/Coding-Standards)
